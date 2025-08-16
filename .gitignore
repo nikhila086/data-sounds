@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded audio files
+*.mp3
+*.wav
+
+# Logs
+logs/
+
+# VS Code settings
+.vscode/
